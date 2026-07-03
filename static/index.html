@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Regulatory Co-Pilot for Banks</title>
+    <link rel="stylesheet" href="/static/app.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Agentic Compliance OS</p>
+        <h1>Regulatory Co-Pilot for Banks</h1>
+        <p class="subtitle">
+          Turn regulatory changes into auditable actions with explainable AI.
+        </p>
+      </div>
+      <div class="hero-card">
+        <h3>Live readiness snapshot</h3>
+        <div id="dashboard-metrics" class="metric-grid"></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Regulation explorer</h2>
+          <span class="pill">Incoming obligations</span>
+        </div>
+        <div id="regulations-list" class="card-list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Gap analysis</h2>
+          <span class="pill">Risk heatmap</span>
+        </div>
+        <div id="gap-list" class="card-list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Work order board</h2>
+          <span class="pill">Remediation flow</span>
+        </div>
+        <div id="work-orders" class="board"></div>
+      </section>
+
+      <section class="panel panel-grid">
+        <div>
+          <div class="panel-header">
+            <h2>AI compliance assistant</h2>
+            <span class="pill">Explainable answers</span>
+          </div>
+          <form id="assistant-form" class="assistant-form">
+            <input id="assistant-input" type="text" placeholder="Ask about risks, sources, or remediation" />
+            <button type="submit">Ask</button>
+          </form>
+          <div id="assistant-response" class="assistant-response">
+            Ask the assistant to summarize the latest obligations.
+          </div>
+        </div>
+        <div>
+          <div class="panel-header">
+            <h2>Audit trail</h2>
+            <span class="pill">Evidence log</span>
+          </div>
+          <div id="audit-list" class="audit-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

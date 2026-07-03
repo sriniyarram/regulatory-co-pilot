@@ -1,0 +1,110 @@
+{
+  "dashboard": {
+    "regulations": 4,
+    "openWorkOrders": 7,
+    "highRiskGaps": 3,
+    "auditEvents": 28
+  },
+  "regulations": [
+    {
+      "id": "reg-001",
+      "title": "EU Capital Monitoring Directive",
+      "jurisdiction": "EU",
+      "effectiveDate": "2026-01-15",
+      "status": "active",
+      "summary": "Requires evidence of ownership, monitoring, and remediation for critical controls."
+    },
+    {
+      "id": "reg-002",
+      "title": "Consumer Data Handling Standard",
+      "jurisdiction": "UK",
+      "effectiveDate": "2026-02-01",
+      "status": "draft",
+      "summary": "Expands obligations around consent, retention, and traceable policy updates."
+    },
+    {
+      "id": "reg-003",
+      "title": "Operational Risk Disclosure Rule",
+      "jurisdiction": "US",
+      "effectiveDate": "2026-03-10",
+      "status": "active",
+      "summary": "Calls for timely escalation of material control weaknesses."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "gap-001",
+      "clause": "CRD 3.2",
+      "title": "Missing control ownership evidence",
+      "product": "Retail lending",
+      "level": "High",
+      "reason": "The control is mapped but the evidence trail is incomplete."
+    },
+    {
+      "id": "gap-002",
+      "clause": "CDA 5.1",
+      "title": "Manual review remains untracked",
+      "product": "Payments",
+      "level": "Critical",
+      "reason": "A manual control lacks task assignment and exception handling."
+    },
+    {
+      "id": "gap-003",
+      "clause": "ORD 2.4",
+      "title": "Delayed remediation workflow",
+      "product": "Corporate banking",
+      "level": "High",
+      "reason": "The workflow is created but approval steps are still incomplete."
+    }
+  ],
+  "workOrders": [
+    {
+      "id": "wo-101",
+      "title": "Map ownership evidence to policy clause",
+      "status": "Open",
+      "owner": "Compliance Ops",
+      "dueDate": "2026-07-12"
+    },
+    {
+      "id": "wo-102",
+      "title": "Build approval path for critical gaps",
+      "status": "In Progress",
+      "owner": "Risk Analytics",
+      "dueDate": "2026-07-14"
+    },
+    {
+      "id": "wo-103",
+      "title": "Review policy update for data retention",
+      "status": "Approved",
+      "owner": "Policy Team",
+      "dueDate": "2026-07-16"
+    }
+  ],
+  "audit": [
+    {
+      "id": "evt-001",
+      "timestamp": "2026-07-03 09:22",
+      "actor": "Analyst",
+      "action": "Gap analysis executed for Capital Monitoring"
+    },
+    {
+      "id": "evt-002",
+      "timestamp": "2026-07-03 10:05",
+      "actor": "Assistant",
+      "action": "Suggested remediation work order"
+    },
+    {
+      "id": "evt-003",
+      "timestamp": "2026-07-03 10:40",
+      "actor": "Compliance Lead",
+      "action": "Approved policy update workflow"
+    }
+  ],
+  "assistant": {
+    "suggestions": [
+      "Show source documents",
+      "Create a new work order",
+      "Summarize top risk areas"
+    ]
+  }
+}
